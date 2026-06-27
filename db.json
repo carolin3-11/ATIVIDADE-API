@@ -1,0 +1,47 @@
+{
+  "obras": [
+    {
+      "id": "1",
+      "titulo": "O Príncipe Cruel",
+      "autor": "Holly Black",
+      "tipo": "Livro",
+      "imagem": "https://m.media-amazon.com/images/I/913FVnW0yQL._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "2",
+      "titulo": "Dr. Stone",
+      "autor": "Riichiro Inagaki",
+      "tipo": "Mangá",
+      "imagem": "https://m.media-amazon.com/images/M/MV5BYzZkYjM1MWMtNTY3Mi00MTMzLTlhNmQtN2ExZjFkYzdjZmFjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "3",
+      "titulo": "A Balada dos Felizes para Nunca",
+      "autor": "Stephanie Garber",
+      "tipo": "Livro",
+      "imagem": "https://m.media-amazon.com/images/I/91TuTFpkT1L.jpg"
+    },
+    {
+      "id": "4",
+      "titulo": "Houseki no Kuni",
+      "autor": "Haruko Ichikawa",
+      "tipo": "Mangá",
+      "imagem": "https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Houseki_no_Kuni.jpg/250px-Houseki_no_Kuni.jpg"
+    },
+    {
+      "titulo": "Alchemised",
+      "autor": " SenLinYu",
+      "tipo": "Livro",
+      "imagem": "https://livrariascuritiba.vteximg.com.br/arquivos/ids/2232779-1000-1000/LV530867.jpg?v=638984874947170000",
+      "id": "hXnMqeGI_vU"
+    },
+    {
+      "titulo": "Aprendiz do Vilão ",
+      "autor": "Hannah Nicole Maehrer",
+      "tipo": "Livro",
+      "imagem": "https://m.media-amazon.com/images/I/81Q4iEvgkSL._UF350,350_QL50_.jpg",
+      "id": "qIzoBi8UUV4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
